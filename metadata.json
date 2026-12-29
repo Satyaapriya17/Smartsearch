@@ -1,0 +1,6 @@
+{
+  "name": "SmartSearch",
+  "description": "Discover curated books and courses through intelligent natural-language search, contextual Search DNA filters, transparent result explanations, and actionable Search Rescue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
